@@ -1,0 +1,44 @@
+@keyframes animation-icon-float {
+    0%,
+    100% {
+        translate: 0 0;
+    }
+    50% {
+        translate: 0 -3px;
+    }
+}
+
+@keyframes animation-icon-wiggle {
+    0%,
+    100% {
+        rotate: 0deg;
+        scale: 1;
+    }
+    25% {
+        rotate: -15deg;
+        scale: 1.2;
+    }
+    75% {
+        rotate: 15deg;
+        scale: 1.2;
+    }
+}
+
+.animation-icon-float {
+    animation: animation-icon-float 2s ease-in-out infinite;
+}
+
+a:hover > .animation-icon-float,
+button:hover > .animation-icon-float {
+    animation: animation-icon-wiggle 0.6s ease-in-out;
+}
+
+li:nth-child(2n) .animation-icon-float {
+    animation-delay: 0.3s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .animation-icon-float {
+        animation: none !important;
+    }
+}
