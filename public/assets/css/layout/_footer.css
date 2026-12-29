@@ -105,13 +105,29 @@
     transform: translateY(-4px);
 }
 
-/* social brand colors, the only hardcoded colors */
-.site-footer .site-footer-social-link-facebook:hover { background: #1877f2; }
-.site-footer .site-footer-social-link-instagram:hover { background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af); }
-.site-footer .site-footer-social-link-linkedin:hover { background: #0a66c2; }
-.site-footer .site-footer-social-link-x:hover { background: #000000; }
-.site-footer .site-footer-social-link-youtube:hover { background: #ff0000; }
-.site-footer .site-footer-social-link-pinterest:hover { background: #e60023; }
+.site-footer .site-footer-social-link-facebook:hover {
+    background: #1877f2;
+}
+
+.site-footer .site-footer-social-link-instagram:hover {
+    background: linear-gradient(45deg, #f58529, #dd2a7b, #8134af);
+}
+
+.site-footer .site-footer-social-link-linkedin:hover {
+    background: #0a66c2;
+}
+
+.site-footer .site-footer-social-link-x:hover {
+    background: #000000;
+}
+
+.site-footer .site-footer-social-link-youtube:hover {
+    background: #ff0000;
+}
+
+.site-footer .site-footer-social-link-pinterest:hover {
+    background: #e60023;
+}
 
 .site-footer .site-footer-heading {
     position: relative;
@@ -176,7 +192,7 @@
     overflow: hidden;
 }
 
-.site-footer-link-list li + li {
+.site-footer-link-list li+li {
     margin-top: 12px;
 }
 
