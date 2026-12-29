@@ -45,6 +45,7 @@
 .navigation-menu-list {
     display: flex;
     height: 100%;
+    gap: 10px;
 }
 
 .navigation-menu-item {
