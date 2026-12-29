@@ -17,7 +17,9 @@
 
 
 :root {
-    --font-family: "Poppins", sans-serif;
+    --font-heading: 'Agrave Pro', sans-serif;
+    --font-body: 'Tinos', 'Times New Roman', serif;
+    --font-family: var(--font-body);
     --black: #000;
     --white: #fff;
 }
@@ -58,6 +60,8 @@ html:root {
     color-scheme: light;
     --bs-body-bg: var(--body);
     --bs-body-color: var(--text);
+    --bs-body-font-family: var(--font-body);
+    --bs-font-sans-serif: var(--font-body);
 }
 
 html:root[data-theme="dark"] {

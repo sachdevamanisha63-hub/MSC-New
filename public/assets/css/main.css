@@ -1,4 +1,4 @@
-
+/* 
 
 @font-face {
   font-family: 'Jost';
@@ -173,4 +173,113 @@ a,
 li,
 h1, h2, h3, h4, h5, h6 {
   font-family: 'Jost', sans-serif;
+} */
+
+
+@import './layout/_index.css';
+@import './themes/_index.css';
+
+@font-face {
+  font-family: 'Agrave Pro';
+  src: url('../fonts/Agrave_Pro/static/AgravePro-Thin.ttf') format('truetype');
+  font-weight: 100;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Agrave Pro';
+  src: url('../fonts/Agrave_Pro/static/AgravePro-ExtraLight.ttf') format('truetype');
+  font-weight: 200;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Agrave Pro';
+  src: url('../fonts/Agrave_Pro/static/AgravePro-Light.ttf') format('truetype');
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Agrave Pro';
+  src: url('../fonts/Agrave_Pro/static/AgravePro-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Agrave Pro';
+  src: url('../fonts/Agrave_Pro/static/AgravePro-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Agrave Pro';
+  src: url('../fonts/Agrave_Pro/static/AgravePro-SemiBold.ttf') format('truetype');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Agrave Pro';
+  src: url('../fonts/Agrave_Pro/static/AgravePro-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Tinos';
+  src: url('../fonts/Tinos/Tinos-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Tinos';
+  src: url('../fonts/Tinos/Tinos-Italic.ttf') format('truetype');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Tinos';
+  src: url('../fonts/Tinos/Tinos-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Tinos';
+  src: url('../fonts/Tinos/Tinos-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+body {
+  font-family: var(--font-body);
+}
+
+button,
+input,
+textarea,
+select {
+  font-family: inherit;
+}
+
+h1, h2, h3, h4, h5, h6,
+.h1, .h2, .h3, .h4, .h5, .h6,
+.navigation-dropdown-column-title {
+  font-family: var(--font-heading);
 }
