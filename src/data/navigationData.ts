@@ -14,10 +14,8 @@ const slugify = (label: string) =>
     .replace(/[^a-z0-9]+/g, "-")
     .replace(/^-|-$/g, "");
 
-// every page gets a flat URL made from its name, e.g. /content-marketing
 const toHref = (label: string) => `/${slugify(label)}`;
 
-// every page lives directly under the domain, e.g. /wordpress-development
 const links = (labels: string[]): NavigationItem[] =>
   labels.map((label) => ({ label, href: `/${slugify(label)}` }));
 
