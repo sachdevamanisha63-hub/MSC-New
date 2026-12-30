@@ -39,13 +39,15 @@ export const footerData: FooterData = {
     { label: "Blogs", href: "/blog" },
     { label: "FAQs", href: "/faqs" },
     { label: "Contact Us", href: "/contact" },
+    { label: "Privacy Policy", href: "/privacy-policy" },
+    { label: "Terms & Conditions", href: "/terms-and-conditions" },
   ],
   serviceLinks: [
     { label: "Digital Marketing", href: "/digital-marketing" },
     { label: "Web Development", href: "/web-development" },
     { label: "Software & App Development", href: "/software-and-app-development" },
     { label: "AI Solutions", href: "/ai-solutions" },
-    { label: "Privacy Policy", href: "/privacy-policy" },
-    { label: "Terms & Conditions", href: "/terms-and-conditions" },
+    { label: "Products", href: "/products" },
+    { label: "Industries", href: "/industries" },
   ],
 };
