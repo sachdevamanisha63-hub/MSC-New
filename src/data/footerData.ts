@@ -37,7 +37,6 @@ export const footerData: FooterData = {
     { label: "Home", href: "/" },
     { label: "About Us", href: "/about" },
     { label: "Blogs", href: "/blog" },
-    { label: "FAQs", href: "/faqs" },
     { label: "Contact Us", href: "/contact" },
     { label: "Privacy Policy", href: "/privacy-policy" },
     { label: "Terms & Conditions", href: "/terms-and-conditions" },
